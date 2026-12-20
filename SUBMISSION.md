@@ -12,9 +12,9 @@
 - [x] **`AI_WORKFLOW.md`**: Practical summary of AI tools used, acceleration areas, changes/rejections, and verification steps
 - [x] **Automated Tests**: `server/tests/api.test.js` (`npm test`) covering auth, CRUD, XSS sanitization, RBAC sharing, and file imports
 - [x] **Demo / Seeded Accounts**: Auto-seeded on startup (`AUTO_SEED=true`)
-  - `alice@syncdraft.dev` / `Password123!` (Product Lead — owns Q1 Product Launch Brief & Weekly Standup)
-  - `bob@syncdraft.dev` / `Password123!` (Staff Engineer — Editor on Q1 Brief, owns API Spec)
-  - `clara@syncdraft.dev` / `Password123!` (Design Lead — Viewer on Q1 Brief, owns Design System Notes)
+  - `aarav@syncdraft.dev` / `Password123!` (Product Lead — owns Q1 Product Launch Brief & Weekly Standup)
+  - `rohan@syncdraft.dev` / `Password123!` (Staff Engineer — Editor on Q1 Brief, owns API Spec)
+  - `priya@syncdraft.dev` / `Password123!` (Design Lead — Viewer on Q1 Brief, owns Design System Notes)
 
 ---
 

@@ -109,7 +109,7 @@ export function ShareModal({ isOpen, onClose, document: doc, onDocumentUpdated, 
                   required
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="Enter teammate email (e.g. bob@syncdraft.dev)"
+                  placeholder="Enter teammate email (e.g. rohan@syncdraft.dev)"
                   className="flex-1 rounded-lg border border-slate-200 px-3 py-2 text-sm outline-none focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100"
                 />
                 <Dropdown

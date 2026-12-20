@@ -15,20 +15,20 @@ export async function seedDatabase({ force = false } = {}) {
 
   const demoUsers = [
     {
-      name: 'Alice Chen',
-      email: 'alice@syncdraft.dev',
+      name: 'Aarav Sharma',
+      email: 'aarav@syncdraft.dev',
       roleTitle: 'Product Lead',
       avatarColor: '#4F46E5',
     },
     {
-      name: 'Bob Patel',
-      email: 'bob@syncdraft.dev',
+      name: 'Rohan Verma',
+      email: 'rohan@syncdraft.dev',
       roleTitle: 'Staff Engineer',
       avatarColor: '#0D9488',
     },
     {
-      name: 'Clara Rivera',
-      email: 'clara@syncdraft.dev',
+      name: 'Priya Nair',
+      email: 'priya@syncdraft.dev',
       roleTitle: 'Design Lead',
       avatarColor: '#DB2777',
     },

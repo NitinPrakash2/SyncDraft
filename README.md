@@ -43,11 +43,11 @@ It focuses on delivering a crisp, end-to-end product slice: rich-text editing, f
 
 | Name | Email | Password | Role Title |
 | --- | --- | --- | --- |
-| Alice Chen | `alice@syncdraft.dev` | `Password123!` | Product Lead |
-| Bob Patel | `bob@syncdraft.dev` | `Password123!` | Staff Engineer |
-| Clara Rivera | `clara@syncdraft.dev` | `Password123!` | Design Lead |
+| Aarav Sharma | `aarav@syncdraft.dev` | `Password123!` | Product Lead |
+| Rohan Verma | `rohan@syncdraft.dev` | `Password123!` | Staff Engineer |
+| Priya Nair | `priya@syncdraft.dev` | `Password123!` | Design Lead |
 
-The login screen also includes **one-click demo login buttons** so reviewers can immediately switch between Alice, Bob, and Clara to test sharing workflows.
+The login screen also includes **one-click demo login buttons** so reviewers can immediately switch between Aarav, Rohan, and Priya to test sharing workflows.
 
 ---
 

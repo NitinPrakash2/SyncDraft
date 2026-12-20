@@ -20,4 +20,4 @@ This note summarizes how I used AI tooling during the SyncDraft assignment, wher
 ## How I Verified Correctness, UX Quality, and Reliability
 1. **Automated API Integration Tests** (`npm test`): Verified health check, auth & invalid credentials, document CRUD, XSS `<script>` stripping, owner/editor/viewer/outsider authorization boundaries, role upgrades/revocations, `.md`/`.txt` imports, and unsupported file rejection.
 2. **Production Build Verification** (`npm run build`): Verified the Vite + React + Tailwind bundle compiles cleanly with zero errors.
-3. **Manual Flow Review**: Checked the end-to-end UX across the seeded demo accounts (`alice@syncdraft.dev`, `bob@syncdraft.dev`, `clara@syncdraft.dev`) — creating/editing docs, autosave status transitions, importing files, sharing with role changes, and read-only viewer enforcement.
+3. **Manual Flow Review**: Checked the end-to-end UX across the seeded demo accounts (`aarav@syncdraft.dev`, `rohan@syncdraft.dev`, `priya@syncdraft.dev`) — creating/editing docs, autosave status transitions, importing files, sharing with role changes, and read-only viewer enforcement.
