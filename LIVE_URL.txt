@@ -1,0 +1,9 @@
+Live App: https://sync-draft-seven.vercel.app
+Live API: https://syncdraft-wt1p.onrender.com
+GitHub:   https://github.com/NitinPrakash2/SyncDraft
+Video:    https://youtu.be/QKH3f3ISDts
+
+Demo Accounts (Password: Password123!):
+- Aarav Sharma (Product Lead):   aarav@syncdraft.dev
+- Rohan Verma (Staff Engineer):  rohan@syncdraft.dev
+- Priya Nair (Design Lead):      priya@syncdraft.dev

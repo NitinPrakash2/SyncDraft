@@ -21,5 +21,5 @@
 ## Links to Fill In Before Final Drive Upload
 - **Live Product URL:** `https://sync-draft-seven.vercel.app`
 - **API URL:** `https://syncdraft-wt1p.onrender.com`
-- **Walkthrough Video URL (3–5 min):** `<add your Loom / unlisted YouTube URL here>`
+- **Walkthrough Video URL (3–5 min):** `https://youtu.be/QKH3f3ISDts`
 - **Google Drive Folder Link:** `<add your Drive folder link here>`
