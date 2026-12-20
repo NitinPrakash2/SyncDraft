@@ -155,3 +155,18 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Uploaded attachments
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Local env files (keep .env.example committed)
+server/.env
+client/.env
+server/.env.local
+client/.env.local
+
+# App dependencies & build outputs
+server/node_modules/
+client/node_modules/
+client/dist/
